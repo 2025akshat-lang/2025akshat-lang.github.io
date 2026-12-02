@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://2025akshat-lang.github.io/sitemap.xml
+Sitemap: https://2025akshat-lang.github.io/Akshat/sitemap.xml
